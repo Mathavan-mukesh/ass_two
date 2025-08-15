@@ -1,0 +1,46 @@
+# Python
+# ==============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# C extensions
+*.pyd
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environment
+.venv/
+env/
+venv/
+.python-version
+
+# IDEs
+.vscode/
+.idea/
+
+# Local LLM model files
+# ==============================================================================
+# The LLM model file is large and should not be committed to Git.
+*.gguf
+
+# Generated files
+# ==============================================================================
+# The output reports from the script.
+*.xlsx
+*.pdf
+
+# Environment variables
+# ==============================================================================
+# The .env file contains local environment variables and secrets.
+.env

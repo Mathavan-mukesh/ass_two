@@ -1,0 +1,11 @@
+python-dotenv
+pandas
+reportlab
+langchain-community
+langchain
+langchain-core
+ddgs
+pypdf
+chromadb
+sentence-transformers
+llama-cpp-python

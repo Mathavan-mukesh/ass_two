@@ -1,0 +1,49 @@
+Nokia 3310
+- Display: 1.5" Monochrome
+- Battery: 900 mAh
+- Features: Snake game, SMS, Long battery life
+
+Motorola Razr V3
+- Display: 2.2" TFT
+- Battery: 680 mAh
+- Features: Flip phone, Camera 0.3 MP
+
+Sony Ericsson K750
+- Display: 1.8" TFT
+- Battery: 900 mAh
+- Features: Camera 2 MP, Walkman player
+
+Nokia 6600
+- Display: 2.1" TFT
+- Battery: 900 mAh
+- Features: Camera 0.3 MP, Symbian OS
+
+Samsung SGH-D500
+- Display: 1.8" TFT
+- Battery: 800 mAh
+- Features: Slider phone, Camera 1.3 MP
+
+LG Chocolate (KG800)
+- Display: 2" TFT
+- Battery: 800 mAh
+- Features: Slider, Music player
+
+BlackBerry Curve 8300
+- Display: 2.5" TFT
+- Battery: 1150 mAh
+- Features: QWERTY keyboard, Email support
+
+HTC Touch
+- Display: 2.8" TFT, Touchscreen
+- Battery: 900 mAh
+- Features: Windows Mobile, Stylus input
+
+Nokia N95
+- Display: 2.6" TFT
+- Battery: 950 mAh
+- Features: Camera 5 MP, GPS, Multimedia
+
+Sony Ericsson W800
+- Display: 1.9" TFT
+- Battery: 900 mAh
+- Features: Walkman, Camera 2 MP
